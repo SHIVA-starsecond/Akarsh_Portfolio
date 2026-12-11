@@ -16,10 +16,7 @@ function App() {
 
       <Background3D />
 
-      {/* Subtle non-blocking CRT scanline overlay */}
-      <div className="hacker-scanlines pointer-events-none fixed inset-0 z-40 opacity-50" />
-
-      <div className="relative min-h-screen flex flex-col font-mono text-emerald-100 overflow-x-hidden">
+      <div className="relative min-h-screen flex flex-col text-slate-100 overflow-x-hidden">
         <Header />
 
         <main className="flex-1 pt-24">

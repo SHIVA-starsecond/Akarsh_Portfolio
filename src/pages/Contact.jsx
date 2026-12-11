@@ -35,26 +35,26 @@ function Contact() {
 
   const contactInfo = [
     {
-      icon: '>',
-      title: 'EMAIL',
+      icon: '📧',
+      title: 'Email',
       content: 'akarshshukla.0212@gmail.com',
       link: 'mailto:akarshshukla.0212@gmail.com',
     },
     {
-      icon: '>',
-      title: 'PHONE',
+      icon: '📞',
+      title: 'Phone',
       content: '+91 6393214690',
       link: 'tel:+916393214690',
     },
     {
-      icon: '>',
-      title: 'LOCATION',
+      icon: '📍',
+      title: 'Location',
       content: 'Lucknow, Uttar Pradesh\nIndia',
     },
     {
-      icon: '>',
-      title: 'LATENCY / RESPONSE',
-      content: 'Typically responds within 24-48 hours',
+      icon: '⏰',
+      title: 'Response Time',
+      content: 'I typically reply within 24–48 hours',
     },
   ];
 
@@ -67,31 +67,23 @@ function Contact() {
     <section className="min-h-screen pt-32 pb-20 relative overflow-hidden">
       <div className="max-w-6xl mx-auto px-6 lg:px-8">
         {/* Page Title */}
-        <h1 className="text-4xl lg:text-6xl font-black text-center bg-gradient-to-r from-emerald-400 via-green-300 to-cyan-400 bg-clip-text text-transparent mb-6 animate-fade-in-up relative">
-          &gt; ./send_message.sh
-          <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 w-32 h-0.5 bg-gradient-to-r from-emerald-400 to-cyan-400 rounded-full"></div>
+        <h1 className="text-4xl lg:text-6xl font-black text-center bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent mb-6 animate-fade-in-up relative">
+          Get In Touch
+          <div className="absolute -bottom-5 left-1/2 transform -translate-x-1/2 w-28 h-1 bg-gradient-to-r from-emerald-400 to-cyan-400 rounded-full"></div>
         </h1>
 
-        <p className="text-center text-base lg:text-lg text-emerald-100/75 max-w-2xl mx-auto mb-16 leading-relaxed animate-fade-in-up animation-delay-200">
-          // Open a direct communication channel. Execute the payload below or connect directly.
+        <p className="text-center text-base lg:text-lg text-slate-300 max-w-2xl mx-auto mb-16 leading-relaxed animate-fade-in-up animation-delay-200">
+          Have a question or want to work together? Fill out the form below or contact me directly.
         </p>
 
         <div className="grid lg:grid-cols-3 gap-8">
-          {/* Contact Terminal Form */}
+          {/* Contact Form */}
           <div className="lg:col-span-2">
-            <div className="relative backdrop-blur-xl bg-black/80 rounded-2xl p-8 lg:p-10 border border-emerald-500/35 overflow-hidden animate-fade-in-up animation-delay-300 shadow-[0_0_30px_rgba(0,255,65,0.08)]">
-              {/* Terminal Bar */}
-              <div className="flex items-center gap-2 pb-4 mb-6 border-b border-emerald-500/20">
-                <span className="w-3 h-3 rounded-full bg-red-500/80" />
-                <span className="w-3 h-3 rounded-full bg-yellow-400/80" />
-                <span className="w-3 h-3 rounded-full bg-emerald-400/90" />
-                <span className="ml-3 text-xs text-emerald-400/80">ssh akarsh@contact-node</span>
-              </div>
-
+            <div className="relative backdrop-blur-xl bg-[#040c08]/85 rounded-3xl p-8 lg:p-10 border border-emerald-500/30 overflow-hidden animate-fade-in-up animation-delay-300 shadow-[0_0_30px_rgba(16,185,129,0.08)]">
               {/* Status Messages */}
               {status === 'success' && (
-                <div className="relative mb-6 p-4 bg-emerald-500/15 border border-emerald-400/60 rounded-xl text-emerald-300 text-sm font-semibold text-center animate-fade-in-up">
-                  [OK] Opening your email app to send your message to akarshshukla.0212@gmail.com.
+                <div className="relative mb-6 p-4 bg-emerald-500/15 border border-emerald-400/50 rounded-2xl text-emerald-200 text-sm font-semibold text-center animate-fade-in-up">
+                  ✓ Opening your email app to send your message to akarshshukla.0212@gmail.com.
                   {mailtoHref && (
                     <a
                       href={mailtoHref}
@@ -104,10 +96,9 @@ function Contact() {
               )}
 
               <form onSubmit={handleSubmit} className="relative space-y-6">
-                {/* Name Field */}
-                <div className="group">
-                  <label htmlFor="name" className="block mb-2 text-xs font-bold text-emerald-400 uppercase tracking-wider">
-                    $ input --name
+                <div>
+                  <label htmlFor="name" className="block mb-2 text-sm font-semibold text-emerald-300">
+                    Your Name
                   </label>
                   <input
                     type="text"
@@ -116,15 +107,14 @@ function Contact() {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    placeholder="Your name"
-                    className="w-full px-5 py-3.5 bg-[#030a06] border border-emerald-500/35 rounded-xl text-emerald-100 placeholder-emerald-700 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(0,255,65,0.2)] transition-all duration-300"
+                    placeholder="Enter your name"
+                    className="w-full px-5 py-3.5 bg-black/70 border border-emerald-500/35 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(16,185,129,0.2)] transition-all duration-300"
                   />
                 </div>
 
-                {/* Email Field */}
-                <div className="group">
-                  <label htmlFor="email" className="block mb-2 text-xs font-bold text-emerald-400 uppercase tracking-wider">
-                    $ input --email
+                <div>
+                  <label htmlFor="email" className="block mb-2 text-sm font-semibold text-emerald-300">
+                    Your Email
                   </label>
                   <input
                     type="email"
@@ -133,15 +123,14 @@ function Contact() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    placeholder="your.email@example.com"
-                    className="w-full px-5 py-3.5 bg-[#030a06] border border-emerald-500/35 rounded-xl text-emerald-100 placeholder-emerald-700 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(0,255,65,0.2)] transition-all duration-300"
+                    placeholder="you@example.com"
+                    className="w-full px-5 py-3.5 bg-black/70 border border-emerald-500/35 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(16,185,129,0.2)] transition-all duration-300"
                   />
                 </div>
 
-                {/* Subject Field */}
-                <div className="group">
-                  <label htmlFor="subject" className="block mb-2 text-xs font-bold text-emerald-400 uppercase tracking-wider">
-                    $ input --subject
+                <div>
+                  <label htmlFor="subject" className="block mb-2 text-sm font-semibold text-emerald-300">
+                    Subject
                   </label>
                   <input
                     type="text"
@@ -150,15 +139,14 @@ function Contact() {
                     value={formData.subject}
                     onChange={handleChange}
                     required
-                    placeholder="What's this about?"
-                    className="w-full px-5 py-3.5 bg-[#030a06] border border-emerald-500/35 rounded-xl text-emerald-100 placeholder-emerald-700 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(0,255,65,0.2)] transition-all duration-300"
+                    placeholder="What would you like to talk about?"
+                    className="w-full px-5 py-3.5 bg-black/70 border border-emerald-500/35 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(16,185,129,0.2)] transition-all duration-300"
                   />
                 </div>
 
-                {/* Message Field */}
-                <div className="group">
-                  <label htmlFor="message" className="block mb-2 text-xs font-bold text-emerald-400 uppercase tracking-wider">
-                    $ input --payload
+                <div>
+                  <label htmlFor="message" className="block mb-2 text-sm font-semibold text-emerald-300">
+                    Message
                   </label>
                   <textarea
                     id="message"
@@ -166,18 +154,17 @@ function Contact() {
                     value={formData.message}
                     onChange={handleChange}
                     required
-                    rows="6"
-                    placeholder="Write your message..."
-                    className="w-full px-5 py-3.5 bg-[#030a06] border border-emerald-500/35 rounded-xl text-emerald-100 placeholder-emerald-700 resize-vertical focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(0,255,65,0.2)] transition-all duration-300"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    className="w-full px-5 py-3.5 bg-black/70 border border-emerald-500/35 rounded-xl text-white placeholder-slate-500 resize-vertical focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(16,185,129,0.2)] transition-all duration-300"
                   ></textarea>
                 </div>
 
-                {/* Submit Button */}
                 <button
                   type="submit"
-                  className="group relative w-full px-8 py-4 bg-gradient-to-r from-emerald-400 to-cyan-400 text-black font-extrabold text-base rounded-xl overflow-hidden transition-all duration-300 hover:scale-[1.02] shadow-[0_0_20px_rgba(0,255,65,0.35)] hover:shadow-[0_0_30px_rgba(34,211,238,0.55)]"
+                  className="w-full px-8 py-4 bg-gradient-to-r from-emerald-400 to-cyan-400 text-slate-950 font-extrabold text-lg rounded-2xl transition-all duration-300 hover:scale-[1.02] shadow-[0_0_20px_rgba(16,185,129,0.35)] hover:shadow-[0_0_30px_rgba(34,211,238,0.55)]"
                 >
-                  <span className="relative z-10">[ EXECUTE: SEND_MESSAGE ]</span>
+                  Send Message
                 </button>
               </form>
             </div>
@@ -188,23 +175,23 @@ function Contact() {
             {contactInfo.map((info, idx) => (
               <div
                 key={idx}
-                className="group backdrop-blur-xl bg-black/75 rounded-xl p-6 border border-emerald-500/30 transition-all duration-300 hover:scale-105 hover:border-emerald-400 hover:shadow-[0_0_20px_rgba(0,255,65,0.2)]"
+                className="group backdrop-blur-xl bg-[#040c08]/85 rounded-2xl p-6 border border-emerald-500/25 transition-all duration-300 hover:scale-[1.03] hover:border-emerald-400/70 hover:shadow-[0_0_20px_rgba(16,185,129,0.18)]"
               >
-                <div className="flex items-start gap-3">
-                  <span className="text-emerald-400 font-black text-lg">{info.icon}</span>
+                <div className="flex items-start gap-4">
+                  <span className="text-2xl">{info.icon}</span>
                   <div className="flex-1 min-w-0">
-                    <h3 className="text-emerald-400 text-xs font-bold mb-1.5 tracking-wider group-hover:text-cyan-300 transition-colors">
-                      // {info.title}
+                    <h3 className="text-emerald-400 font-bold mb-1 group-hover:text-cyan-300 transition-colors">
+                      {info.title}
                     </h3>
                     {info.link ? (
                       <a
                         href={info.link}
-                        className="text-emerald-100/85 text-sm hover:text-emerald-300 transition-colors whitespace-pre-line break-all block"
+                        className="text-slate-300 text-sm hover:text-white transition-colors whitespace-pre-line break-all block"
                       >
                         {info.content}
                       </a>
                     ) : (
-                      <p className="text-emerald-100/85 text-sm group-hover:text-emerald-300 transition-colors whitespace-pre-line break-all">
+                      <p className="text-slate-300 text-sm group-hover:text-white transition-colors whitespace-pre-line break-all">
                         {info.content}
                       </p>
                     )}
@@ -214,9 +201,10 @@ function Contact() {
             ))}
 
             {/* Social Links */}
-            <div className="backdrop-blur-xl bg-black/75 rounded-xl p-6 border border-emerald-500/30">
-              <h3 className="text-emerald-400 text-xs font-bold mb-4 tracking-wider">
-                // SOCIAL_NODES
+            <div className="backdrop-blur-xl bg-[#040c08]/85 rounded-2xl p-6 border border-emerald-500/25">
+              <h3 className="text-emerald-400 font-bold mb-4 flex items-center gap-2">
+                <span>🔗</span>
+                Social Links
               </h3>
               <ul className="space-y-3">
                 {socialLinks.map((social, idx) => (
@@ -225,9 +213,9 @@ function Contact() {
                       href={social.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group/link flex items-center gap-3 text-sm text-emerald-100/80 hover:text-cyan-300 transition-all duration-300 hover:translate-x-2"
+                      className="flex items-center gap-3 text-sm text-slate-300 hover:text-cyan-300 transition-all duration-300 hover:translate-x-1.5"
                     >
-                      <span className="text-emerald-400 font-bold">$</span>
+                      <span className="text-emerald-400 font-bold">→</span>
                       <span>{social.name}</span>
                     </a>
                   </li>
