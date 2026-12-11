@@ -6,10 +6,6 @@ export default {
   ],
   theme: {
     extend: {
-      fontFamily: {
-        sans: ['"Inter"', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
-      },
       animation: {
         'gradient': 'gradient 8s linear infinite',
         'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
@@ -17,7 +13,6 @@ export default {
         'blob': 'blob 7s infinite',
         'shimmer': 'shimmer 8s linear infinite',
         'ping-slow': 'ping 4s cubic-bezier(0, 0, 0.2, 1) infinite',
-        'blink': 'blink 1s step-end infinite',
       },
       keyframes: {
         gradient: {
@@ -41,10 +36,6 @@ export default {
         shimmer: {
           '0%': { transform: 'translateX(-100%)' },
           '100%': { transform: 'translateX(100%)' },
-        },
-        blink: {
-          '0%, 100%': { opacity: '1' },
-          '50%': { opacity: '0' },
         },
       },
     },

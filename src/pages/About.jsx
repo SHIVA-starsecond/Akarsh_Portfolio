@@ -3,7 +3,7 @@ import React from 'react';
 function About() {
   const stats = [
     { number: '10+', label: 'Projects Completed' },
-    { number: '9.01', label: 'B.Tech CGPA' },
+    { number: '9.01', label: 'CGPA (B.Tech CSE)' },
     { number: '15+', label: 'Technologies' },
     { number: '100%', label: 'Dedicated' },
   ];
@@ -17,7 +17,7 @@ function About() {
     {
       degree: 'Certifications & Achievements',
       field: 'Cognizant (React, GenAI, Agentic AI) & NPTEL (Business Analytics)',
-      year: 'Completed',
+      year: 'Verified',
     },
     {
       degree: 'Class XII (Senior Secondary)',
@@ -32,75 +32,80 @@ function About() {
   ];
 
   const whatIDo = [
-    'Build clean, fast, and responsive websites using React and Tailwind CSS',
-    'Design organized databases and speed up how data is saved and loaded',
-    'Create secure backend servers, login systems, and live video chat features',
-    'Connect cloud tools like AWS and AI models into everyday web applications',
+    'Build scalable MERN stack applications and responsive React interfaces',
+    'Design SQL/NoSQL database schemas and optimize query performance',
+    'Architect secure RESTful APIs with JWT auth and real-time WebRTC/Socket.IO',
+    'Integrate AWS (S3), Docker, and AI pipelines into production workflows',
   ];
 
   return (
     <section className="min-h-screen pt-32 pb-20">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Page Title */}
-        <h1 className="text-4xl lg:text-6xl font-black text-center bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent mb-16 animate-fade-in-up relative">
+        <h1 className="text-5xl lg:text-7xl font-black text-center bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent mb-20 animate-fade-in-up relative">
           About Me
-          <div className="absolute -bottom-5 left-1/2 transform -translate-x-1/2 w-28 h-1 bg-gradient-to-r from-emerald-400 to-cyan-400 rounded-full"></div>
+          <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 w-32 h-1.5 bg-gradient-to-r from-indigo-500 to-pink-500 rounded-full"></div>
         </h1>
 
         {/* Main Content Grid */}
-        <div className="grid lg:grid-cols-3 gap-10 mb-20">
+        <div className="grid lg:grid-cols-3 gap-12 mb-20">
           {/* About Text - Takes 2 columns */}
-          <div className="lg:col-span-2 space-y-8">
-            <div className="p-7 rounded-2xl bg-[#040c08]/80 backdrop-blur-xl border border-emerald-500/25 animate-fade-in-up">
-              <h2 className="relative text-2xl font-bold text-emerald-400 mb-3 pl-4">
+          <div className="lg:col-span-2 space-y-12">
+            {/* Who I Am */}
+            <div className="group animate-fade-in-up">
+              <h2 className="relative text-3xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-6 pl-6">
                 Who I Am
-                <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-emerald-400 to-cyan-400 rounded-full"></div>
+                <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-indigo-500 to-purple-500 rounded-full"></div>
               </h2>
-              <p className="text-base lg:text-lg text-slate-300 leading-relaxed pl-4">
-                I&apos;m Akarsh Shukla, a Full Stack Engineer who loves building complete web
-                applications from start to finish. I focus on making websites fast, easy to use,
-                and secure behind the scenes.
+              <p className="text-lg text-slate-300 leading-relaxed pl-6">
+                I'm Akarsh Shukla, a Full Stack Engineer experienced in building scalable MERN stack
+                applications and SQL database schemas. I specialize in frontend optimization, RESTful
+                API design, and WebRTC real-time communication.
               </p>
             </div>
 
-            <div className="p-7 rounded-2xl bg-[#040c08]/80 backdrop-blur-xl border border-emerald-500/25 animate-fade-in-up animation-delay-200">
-              <h2 className="relative text-2xl font-bold text-emerald-400 mb-3 pl-4">
+            {/* My Journey */}
+            <div className="group animate-fade-in-up animation-delay-200">
+              <h2 className="relative text-3xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-6 pl-6">
                 My Journey
-                <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-emerald-400 to-cyan-400 rounded-full"></div>
+                <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-indigo-500 to-purple-500 rounded-full"></div>
               </h2>
-              <p className="text-base lg:text-lg text-slate-300 leading-relaxed pl-4">
-                While studying Computer Science at VIT Bhopal University, I worked as a Software
-                Engineering Intern at COSMIC365—where I helped make web pages load faster, improved
-                server response times, and sped up database searches.
+              <p className="text-lg text-slate-300 leading-relaxed pl-6">
+                While pursuing my B.Tech in Computer Science at VIT Bhopal University, I gained hands-on
+                industry experience as a Software Engineering Intern at COSMIC365—optimizing frontend
+                load times, API middleware, and MySQL query performance across the full stack.
               </p>
             </div>
 
-            <div className="p-7 rounded-2xl bg-[#040c08]/80 backdrop-blur-xl border border-emerald-500/25 animate-fade-in-up animation-delay-300">
-              <h2 className="relative text-2xl font-bold text-emerald-400 mb-4 pl-4">
+            {/* What I Do */}
+            <div className="group animate-fade-in-up animation-delay-300">
+              <h2 className="relative text-3xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-6 pl-6">
                 What I Do
-                <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-emerald-400 to-cyan-400 rounded-full"></div>
+                <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-indigo-500 to-purple-500 rounded-full"></div>
               </h2>
-              <ul className="space-y-3 pl-4">
+              <ul className="space-y-4 pl-6">
                 {whatIDo.map((item, idx) => (
                   <li
                     key={idx}
-                    className="flex items-start gap-3 text-base lg:text-lg text-slate-300 group/item hover:text-emerald-200 transition-all duration-300"
+                    className="flex items-start gap-4 text-lg text-slate-300 group/item hover:text-white transition-all duration-300 hover:translate-x-2"
                   >
-                    <span className="text-emerald-400 font-bold">→</span>
+                    <span className="text-2xl text-indigo-500 group-hover/item:text-pink-500 group-hover/item:scale-125 transition-all duration-300">→</span>
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="p-7 rounded-2xl bg-[#040c08]/80 backdrop-blur-xl border border-emerald-500/25 animate-fade-in-up animation-delay-400">
-              <h2 className="relative text-2xl font-bold text-emerald-400 mb-3 pl-4">
+            {/* Beyond Code */}
+            <div className="group animate-fade-in-up animation-delay-400">
+              <h2 className="relative text-3xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-6 pl-6">
                 Beyond Code
-                <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-emerald-400 to-cyan-400 rounded-full"></div>
+                <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-indigo-500 to-purple-500 rounded-full"></div>
               </h2>
-              <p className="text-base lg:text-lg text-slate-300 leading-relaxed pl-4">
-                Outside of regular coding, I enjoy learning how large systems are designed, working
-                with cloud tools like AWS, and experimenting with new AI tools to automate everyday tasks.
+              <p className="text-lg text-slate-300 leading-relaxed pl-6">
+                I'm passionate about system design, AWS cloud integration, and secure coding practices.
+                Outside coursework and development, I explore Generative & Agentic AI workflows and
+                continuously sharpen my problem-solving skills.
               </p>
             </div>
           </div>
@@ -110,13 +115,16 @@ function About() {
             {stats.map((stat, idx) => (
               <div
                 key={idx}
-                className="group relative backdrop-blur-xl bg-[#040c08]/85 border border-emerald-500/35 rounded-2xl p-8 text-center transition-all duration-500 hover:scale-105 hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(16,185,129,0.22)] animate-fade-in-up cursor-pointer"
+                className="group relative backdrop-blur-xl bg-gradient-to-br from-indigo-600/20 to-purple-600/20 border-2 border-indigo-500/30 rounded-2xl p-8 text-center transition-all duration-500 hover:scale-105 hover:border-indigo-500/60 hover:shadow-2xl hover:shadow-indigo-500/40 animate-fade-in-up cursor-pointer"
                 style={{ animationDelay: `${idx * 100}ms` }}
               >
-                <h3 className="text-5xl lg:text-6xl font-black bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent mb-2 group-hover:scale-105 transition-transform duration-300">
+                {/* Glow Effect on Hover */}
+                <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/30 to-purple-500/30 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-xl"></div>
+                
+                <h3 className="relative text-5xl lg:text-6xl font-black bg-gradient-to-r from-indigo-400 to-pink-400 bg-clip-text text-transparent mb-3 group-hover:scale-110 transition-transform duration-300">
                   {stat.number}
                 </h3>
-                <p className="text-base font-semibold text-slate-300 group-hover:text-emerald-200 transition-colors duration-300">
+                <p className="relative text-lg font-semibold text-slate-300 group-hover:text-white transition-colors duration-300">
                   {stat.label}
                 </p>
               </div>
@@ -125,26 +133,31 @@ function About() {
         </div>
 
         {/* Education Section */}
-        <div className="relative backdrop-blur-xl bg-[#040c08]/80 border border-emerald-500/25 rounded-3xl p-8 lg:p-14 overflow-hidden animate-fade-in-up animation-delay-500">
-          <h2 className="text-3xl lg:text-4xl font-bold text-center bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent mb-12">
-            Education &amp; Certifications
+        <div className="relative backdrop-blur-xl bg-slate-900/40 border border-indigo-500/20 rounded-3xl p-12 lg:p-16 overflow-hidden animate-fade-in-up animation-delay-500">
+          {/* Background Shimmer */}
+          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-indigo-500/10 to-transparent animate-shimmer"></div>
+          
+          <h2 className="relative text-4xl font-bold text-center bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-12">
+            Education & Certifications
+            <div className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-indigo-500 to-pink-500 rounded-full"></div>
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8 relative z-10">
             {education.map((edu, idx) => (
               <div
                 key={idx}
-                className="group relative backdrop-blur-lg bg-black/60 rounded-2xl p-8 border border-emerald-500/25 transition-all duration-500 hover:scale-[1.03] hover:border-emerald-400/70 hover:shadow-[0_0_25px_rgba(16,185,129,0.2)]"
+                className="group relative backdrop-blur-lg bg-slate-800/50 rounded-2xl p-8 border border-indigo-500/30 transition-all duration-500 hover:scale-105 hover:border-indigo-500/60 hover:shadow-xl hover:shadow-indigo-500/30"
               >
-                <div className="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-emerald-400 via-cyan-400 to-emerald-400 rounded-t-2xl transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
-
-                <h3 className="text-xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors duration-300">
+                {/* Top Border Animation */}
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-t-2xl transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                
+                <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-indigo-400 group-hover:to-pink-400 group-hover:bg-clip-text transition-all duration-300">
                   {edu.degree}
                 </h3>
-                <p className="text-slate-300 mb-4 text-base">
+                <p className="text-slate-300 mb-4 text-lg">
                   {edu.field}
                 </p>
-                <span className="inline-block px-4 py-1.5 bg-emerald-500/15 border border-emerald-400/40 rounded-lg text-sm text-emerald-300 font-semibold">
+                <span className="inline-block px-4 py-2 bg-indigo-600/20 border border-indigo-500/40 rounded-lg text-indigo-400 font-bold group-hover:bg-indigo-600/30 group-hover:border-indigo-500/60 group-hover:scale-105 transition-all duration-300">
                   {edu.year}
                 </span>
               </div>

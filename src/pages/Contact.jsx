@@ -54,7 +54,7 @@ function Contact() {
     {
       icon: '⏰',
       title: 'Response Time',
-      content: 'I typically reply within 24–48 hours',
+      content: 'I typically respond within 24-48 hours',
     },
   ];
 
@@ -65,29 +65,34 @@ function Contact() {
 
   return (
     <section className="min-h-screen pt-32 pb-20 relative overflow-hidden">
+
       <div className="max-w-6xl mx-auto px-6 lg:px-8">
         {/* Page Title */}
-        <h1 className="text-4xl lg:text-6xl font-black text-center bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent mb-6 animate-fade-in-up relative">
+        <h1 className="text-5xl lg:text-7xl font-black text-center bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent mb-6 animate-fade-in-up relative">
           Get In Touch
-          <div className="absolute -bottom-5 left-1/2 transform -translate-x-1/2 w-28 h-1 bg-gradient-to-r from-emerald-400 to-cyan-400 rounded-full"></div>
+          <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 w-32 h-1.5 bg-gradient-to-r from-indigo-500 to-pink-500 rounded-full"></div>
         </h1>
 
-        <p className="text-center text-base lg:text-lg text-slate-300 max-w-2xl mx-auto mb-16 leading-relaxed animate-fade-in-up animation-delay-200">
-          Have a question or want to work together? Fill out the form below or contact me directly.
+        <p className="text-center text-lg text-slate-300 max-w-2xl mx-auto mb-16 leading-relaxed animate-fade-in-up animation-delay-200">
+          Have a question or want to collaborate? I'd love to hear from you. 
+          Fill out the form below or reach out directly.
         </p>
 
         <div className="grid lg:grid-cols-3 gap-8">
           {/* Contact Form */}
           <div className="lg:col-span-2">
-            <div className="relative backdrop-blur-xl bg-[#040c08]/85 rounded-3xl p-8 lg:p-10 border border-emerald-500/30 overflow-hidden animate-fade-in-up animation-delay-300 shadow-[0_0_30px_rgba(16,185,129,0.08)]">
+            <div className="relative backdrop-blur-xl bg-gradient-to-br from-slate-900/80 to-slate-900/60 rounded-3xl p-8 lg:p-12 border-2 border-indigo-500/30 overflow-hidden animate-fade-in-up animation-delay-300">
+              {/* Background Gradient Animation */}
+              <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/5 to-purple-500/5 animate-pulse"></div>
+
               {/* Status Messages */}
               {status === 'success' && (
-                <div className="relative mb-6 p-4 bg-emerald-500/15 border border-emerald-400/50 rounded-2xl text-emerald-200 text-sm font-semibold text-center animate-fade-in-up">
+                <div className="relative mb-6 p-4 bg-emerald-500/20 border-2 border-emerald-500/50 rounded-2xl text-emerald-300 font-semibold text-center animate-fade-in-up">
                   ✓ Opening your email app to send your message to akarshshukla.0212@gmail.com.
                   {mailtoHref && (
                     <a
                       href={mailtoHref}
-                      className="block mt-2 text-xs underline text-cyan-300 hover:text-white"
+                      className="block mt-2 text-sm underline text-indigo-300 hover:text-white"
                     >
                       Click here if your email app didn’t open automatically
                     </a>
@@ -96,9 +101,10 @@ function Contact() {
               )}
 
               <form onSubmit={handleSubmit} className="relative space-y-6">
-                <div>
-                  <label htmlFor="name" className="block mb-2 text-sm font-semibold text-emerald-300">
-                    Your Name
+                {/* Name Field */}
+                <div className="group">
+                  <label htmlFor="name" className="block mb-2 text-sm font-bold text-slate-300 uppercase tracking-wider group-focus-within:text-indigo-400 transition-colors">
+                    Name
                   </label>
                   <input
                     type="text"
@@ -107,14 +113,15 @@ function Contact() {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    placeholder="Enter your name"
-                    className="w-full px-5 py-3.5 bg-black/70 border border-emerald-500/35 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(16,185,129,0.2)] transition-all duration-300"
+                    placeholder="Your name"
+                    className="w-full px-6 py-4 bg-slate-800/70 backdrop-blur-sm border-2 border-indigo-500/30 rounded-2xl text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:shadow-lg focus:shadow-indigo-500/30 transition-all duration-300"
                   />
                 </div>
 
-                <div>
-                  <label htmlFor="email" className="block mb-2 text-sm font-semibold text-emerald-300">
-                    Your Email
+                {/* Email Field */}
+                <div className="group">
+                  <label htmlFor="email" className="block mb-2 text-sm font-bold text-slate-300 uppercase tracking-wider group-focus-within:text-indigo-400 transition-colors">
+                    Email
                   </label>
                   <input
                     type="email"
@@ -123,13 +130,14 @@ function Contact() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    placeholder="you@example.com"
-                    className="w-full px-5 py-3.5 bg-black/70 border border-emerald-500/35 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(16,185,129,0.2)] transition-all duration-300"
+                    placeholder="your.email@example.com"
+                    className="w-full px-6 py-4 bg-slate-800/70 backdrop-blur-sm border-2 border-indigo-500/30 rounded-2xl text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:shadow-lg focus:shadow-indigo-500/30 transition-all duration-300"
                   />
                 </div>
 
-                <div>
-                  <label htmlFor="subject" className="block mb-2 text-sm font-semibold text-emerald-300">
+                {/* Subject Field */}
+                <div className="group">
+                  <label htmlFor="subject" className="block mb-2 text-sm font-bold text-slate-300 uppercase tracking-wider group-focus-within:text-indigo-400 transition-colors">
                     Subject
                   </label>
                   <input
@@ -139,13 +147,14 @@ function Contact() {
                     value={formData.subject}
                     onChange={handleChange}
                     required
-                    placeholder="What would you like to talk about?"
-                    className="w-full px-5 py-3.5 bg-black/70 border border-emerald-500/35 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(16,185,129,0.2)] transition-all duration-300"
+                    placeholder="What's this about?"
+                    className="w-full px-6 py-4 bg-slate-800/70 backdrop-blur-sm border-2 border-indigo-500/30 rounded-2xl text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:shadow-lg focus:shadow-indigo-500/30 transition-all duration-300"
                   />
                 </div>
 
-                <div>
-                  <label htmlFor="message" className="block mb-2 text-sm font-semibold text-emerald-300">
+                {/* Message Field */}
+                <div className="group">
+                  <label htmlFor="message" className="block mb-2 text-sm font-bold text-slate-300 uppercase tracking-wider group-focus-within:text-indigo-400 transition-colors">
                     Message
                   </label>
                   <textarea
@@ -154,17 +163,21 @@ function Contact() {
                     value={formData.message}
                     onChange={handleChange}
                     required
-                    rows="5"
-                    placeholder="Write your message here..."
-                    className="w-full px-5 py-3.5 bg-black/70 border border-emerald-500/35 rounded-xl text-white placeholder-slate-500 resize-vertical focus:outline-none focus:border-emerald-400 focus:shadow-[0_0_15px_rgba(16,185,129,0.2)] transition-all duration-300"
+                    rows="6"
+                    placeholder="Tell me more..."
+                    className="w-full px-6 py-4 bg-slate-800/70 backdrop-blur-sm border-2 border-indigo-500/30 rounded-2xl text-white placeholder-slate-500 resize-vertical focus:outline-none focus:border-indigo-500 focus:shadow-lg focus:shadow-indigo-500/30 transition-all duration-300"
                   ></textarea>
                 </div>
 
+                {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full px-8 py-4 bg-gradient-to-r from-emerald-400 to-cyan-400 text-slate-950 font-extrabold text-lg rounded-2xl transition-all duration-300 hover:scale-[1.02] shadow-[0_0_20px_rgba(16,185,129,0.35)] hover:shadow-[0_0_30px_rgba(34,211,238,0.55)]"
+                  className="group relative w-full px-8 py-5 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold text-lg rounded-2xl overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-indigo-500/50"
                 >
-                  Send Message
+                  <span className="relative z-10">
+                    Send Message
+                  </span>
+                  <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
                 </button>
               </form>
             </div>
@@ -172,26 +185,31 @@ function Contact() {
 
           {/* Contact Info Sidebar */}
           <div className="space-y-6 animate-fade-in-up animation-delay-400">
+            {/* Info Cards */}
             {contactInfo.map((info, idx) => (
               <div
                 key={idx}
-                className="group backdrop-blur-xl bg-[#040c08]/85 rounded-2xl p-6 border border-emerald-500/25 transition-all duration-300 hover:scale-[1.03] hover:border-emerald-400/70 hover:shadow-[0_0_20px_rgba(16,185,129,0.18)]"
+                className="group backdrop-blur-xl bg-slate-900/60 rounded-2xl p-6 border-2 border-indigo-500/20 transition-all duration-300 hover:scale-105 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/20"
               >
                 <div className="flex items-start gap-4">
-                  <span className="text-2xl">{info.icon}</span>
-                  <div className="flex-1 min-w-0">
-                    <h3 className="text-emerald-400 font-bold mb-1 group-hover:text-cyan-300 transition-colors">
+                  <span className="text-3xl transform group-hover:scale-125 group-hover:rotate-12 transition-all duration-300">
+                    {info.icon}
+                  </span>
+                  <div className="flex-1 min-w-0"> {/* Added min-w-0 to ensure flex child shrinks properly */}
+                    <h3 className="text-indigo-400 font-bold mb-2 group-hover:text-pink-400 transition-colors">
                       {info.title}
                     </h3>
                     {info.link ? (
                       <a
                         href={info.link}
-                        className="text-slate-300 text-sm hover:text-white transition-colors whitespace-pre-line break-all block"
+                        // ADDED 'break-all' to the className below
+                        className="text-slate-300 hover:text-white transition-colors whitespace-pre-line break-all block" 
                       >
                         {info.content}
                       </a>
                     ) : (
-                      <p className="text-slate-300 text-sm group-hover:text-white transition-colors whitespace-pre-line break-all">
+                      // ADDED 'break-all' to the className below
+                      <p className="text-slate-300 group-hover:text-white transition-colors whitespace-pre-line break-all">
                         {info.content}
                       </p>
                     )}
@@ -199,11 +217,11 @@ function Contact() {
                 </div>
               </div>
             ))}
-
+          
             {/* Social Links */}
-            <div className="backdrop-blur-xl bg-[#040c08]/85 rounded-2xl p-6 border border-emerald-500/25">
-              <h3 className="text-emerald-400 font-bold mb-4 flex items-center gap-2">
-                <span>🔗</span>
+            <div className="backdrop-blur-xl bg-slate-900/60 rounded-2xl p-6 border-2 border-indigo-500/20">
+              <h3 className="text-indigo-400 font-bold mb-4 flex items-center gap-2">
+                <span className="text-2xl">🔗</span>
                 Social Links
               </h3>
               <ul className="space-y-3">
@@ -213,9 +231,9 @@ function Contact() {
                       href={social.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-3 text-sm text-slate-300 hover:text-cyan-300 transition-all duration-300 hover:translate-x-1.5"
+                      className="group/link flex items-center gap-3 text-slate-300 hover:text-white transition-all duration-300 hover:translate-x-2"
                     >
-                      <span className="text-emerald-400 font-bold">→</span>
+                      <span className="text-indigo-500 group-hover/link:text-pink-500 transition-colors">→</span>
                       <span>{social.name}</span>
                     </a>
                   </li>

@@ -3,20 +3,20 @@ import { Canvas } from '@react-three/fiber';
 import { OrbitControls, Float } from '@react-three/drei';
 import { useSpring, animated, config } from '@react-spring/three';
 
-// Hacker / Cyber Matrix Cube Colors
+// Define your Tech Stack Colors
 const COLORS = {
-  base: '#06281e',
-  right: '#00ff41',  // Matrix Green
-  left: '#06b6d4',   // Cyber Cyan
-  top: '#4ade80',    // Neon Mint
-  bottom: '#84cc16', // Lime Pulse
-  front: '#10b981',  // Emerald Core
-  back: '#22d3ee',   // Terminal Cyan
+  base: '#ffffff',
+  right: '#ec4899',  // Pink
+  left: '#a855f7',   // Purple
+  top: '#ffffff',    // White
+  bottom: '#f7df1e', // JS Yellow
+  front: '#61dafb',  // React Blue
+  back: '#68a063',   // Node Green
 };
 
 function Cubie({ position, hovered }) {
   const [x, y, z] = position;
-
+  
   const materials = useMemo(() => {
     return [
       x === 1 ? COLORS.right : COLORS.base,
@@ -28,30 +28,37 @@ function Cubie({ position, hovered }) {
     ];
   }, [x, y, z]);
 
+  // Animation
   const { pos } = useSpring({
-    pos: hovered ? [x * 1.6, y * 1.6, z * 1.6] : [x, y, z],
+    pos: hovered 
+      ? [x * 1.6, y * 1.6, z * 1.6]
+      : [x, y, z],
     config: config.wobbly,
   });
 
   return (
     <animated.mesh position={pos}>
-      <boxGeometry args={[0.95, 0.95, 0.95]} />
-
+      <boxGeometry args={[0.95, 0.95, 0.95]} /> 
+      
       {materials.map((color, i) => (
-        <meshPhysicalMaterial
-          key={i}
-          attach={`material-${i}`}
+        <meshPhysicalMaterial 
+          key={i} 
+          attach={`material-${i}`} 
           color={color}
+          
+          // === BALANCED GLASS SETTINGS ===
           transparent={true}
-          opacity={0.5}
-          transmission={0.55}
-          roughness={0.12}
-          metalness={0.2}
-          reflectivity={0.85}
-          thickness={1.5}
+          opacity={0.4}       // Increased from 0.15 to 0.4 (More visible color)
+          transmission={0.6}  // Reduced from 0.9 to 0.6 (Less fully clear, more colored glass)
+          roughness={0.1}
+          metalness={0.1}
+          reflectivity={0.8}
+          thickness={1.5}     // Thicker glass captures more light
           ior={1.5}
-          emissive={color === COLORS.base ? '#02150c' : color}
-          emissiveIntensity={color === COLORS.base ? 0.25 : 1.3}
+          
+          // === GLOW ===
+          emissive={color === COLORS.base ? '#000000' : color} 
+          emissiveIntensity={1.2} // Boosted glow so colors pop
         />
       ))}
     </animated.mesh>
@@ -77,7 +84,7 @@ function RubiksCube() {
     <group
       onPointerOver={() => setHover(true)}
       onPointerOut={() => setHover(false)}
-      scale={0.8}
+      scale={0.8} 
       rotation={[0.5, 0.5, 0]}
     >
       <Float speed={2} rotationIntensity={1} floatIntensity={1}>
@@ -96,10 +103,16 @@ export default function Hero3D() {
     <div className="h-[500px] w-full cursor-pointer">
       <Canvas camera={{ position: [0, 0, 8], fov: 45 }}>
         <ambientLight intensity={0.4} />
-        <spotLight position={[0, 0, -10]} intensity={2} color="#00ff41" />
-        <pointLight position={[10, 10, 10]} intensity={3} color="#00ff41" />
-        <pointLight position={[-10, -10, 10]} intensity={3} color="#06b6d4" />
+        
+        {/* Backlight */}
+        <spotLight position={[0, 0, -10]} intensity={2} color="#ffffff" />
+        
+        {/* Front Lights - Boosted intensity for more color */}
+        <pointLight position={[10, 10, 10]} intensity={3} color="#61dafb" />
+        <pointLight position={[-10, -10, 10]} intensity={3} color="#ec4899" />
+        
         <RubiksCube />
+        
         <OrbitControls enableZoom={false} autoRotate autoRotateSpeed={2} />
       </Canvas>
     </div>
