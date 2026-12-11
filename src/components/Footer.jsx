@@ -6,41 +6,41 @@ function Footer() {
 
   const footerSections = [
     {
-      title: 'Contact Info',
+      title: '// CONTACT_INFO',
       items: [
-        { text: 'Email: akarshshukla.0212@gmail.com', icon: '📧' },
-        { text: 'Phone: +91 6393214690', icon: '📞' },
-        { text: 'Location: Lucknow, Uttar Pradesh, India', icon: '📍' },
+        { text: 'email: akarshshukla.0212@gmail.com', icon: '>' },
+        { text: 'phone: +91 6393214690', icon: '>' },
+        { text: 'loc: Lucknow, Uttar Pradesh, India', icon: '>' },
       ],
     },
     {
-      title: 'Social Links',
+      title: '// SOCIAL_NODES',
       items: [
-        { text: 'GitHub', href: 'https://github.com/SHIVA-starsecond', icon: '🔗' },
-        { text: 'LinkedIn', href: 'https://www.linkedin.com/in/akarsh-shukla-b55918278', icon: '🔗' },
+        { text: 'GitHub', href: 'https://github.com/SHIVA-starsecond', icon: '$' },
+        { text: 'LinkedIn', href: 'https://www.linkedin.com/in/akarsh-shukla-b55918278', icon: '$' },
       ],
     },
     {
-      title: 'Quick Links',
+      title: '// QUICK_ROUTES',
       items: [
-        { text: 'Home', path: '/' },
-        { text: 'About', path: '/about' },
-        { text: 'Projects', path: '/projects' },
-        { text: 'Contact', path: '/contact' },
+        { text: './home', path: '/' },
+        { text: './about', path: '/about' },
+        { text: './projects', path: '/projects' },
+        { text: './contact', path: '/contact' },
       ],
     },
   ];
 
   return (
-    <footer className="relative mt-32 bg-gradient-to-b from-slate-900/90 to-slate-950/95 backdrop-blur-xl border-t-2 border-indigo-500/30 overflow-hidden">
-      {/* Animated Background Effects */}
+    <footer className="relative mt-32 bg-black/95 backdrop-blur-xl border-t border-emerald-500/40 overflow-hidden">
+      {/* Cyber Ambient Glow */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-1/2 -left-1/4 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl animate-blob"></div>
-        <div className="absolute -bottom-1/2 -right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl animate-blob animation-delay-2000"></div>
+        <div className="absolute -top-1/2 -left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl animate-blob"></div>
+        <div className="absolute -bottom-1/2 -right-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl animate-blob animation-delay-2000"></div>
       </div>
 
       {/* Animated Top Border */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 opacity-70"></div>
+      <div className="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-emerald-500 via-cyan-400 to-emerald-500 opacity-80"></div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-20">
         {/* Footer Content Grid */}
@@ -51,42 +51,40 @@ function Footer() {
               className="group space-y-6 animate-fade-in-up"
               style={{ animationDelay: `${idx * 100}ms` }}
             >
-              {/* Section Title */}
-              <h3 className="relative text-xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent pb-3">
+              <h3 className="relative text-lg font-bold text-emerald-400 pb-3 tracking-wider">
                 {section.title}
-                <div className="absolute bottom-0 left-0 w-0 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full group-hover:w-16 transition-all duration-500"></div>
+                <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-400 to-cyan-400 rounded-full group-hover:w-20 transition-all duration-500"></div>
               </h3>
 
-              {/* Section Items */}
-              <ul className="space-y-3">
+              <ul className="space-y-3 text-sm">
                 {section.items.map((item, itemIdx) => (
                   <li key={itemIdx} className="flex items-start gap-3 group/item">
                     {item.icon && (
-                      <span className="text-lg transform group-hover/item:scale-125 group-hover/item:rotate-12 transition-all duration-300">
+                      <span className="text-emerald-400 font-bold group-hover/item:text-cyan-300 transition-colors">
                         {item.icon}
                       </span>
                     )}
-                    
+
                     {item.href ? (
                       <a
                         href={item.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="relative text-slate-300 hover:text-white transition-all duration-300 group-hover/item:translate-x-2 inline-block"
+                        className="relative text-emerald-100/80 hover:text-emerald-300 transition-all duration-300 group-hover/item:translate-x-2 inline-block"
                       >
                         {item.text}
-                        <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-indigo-500 to-pink-500 group-hover/item:w-full transition-all duration-300"></span>
+                        <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-400 to-cyan-400 group-hover/item:w-full transition-all duration-300"></span>
                       </a>
                     ) : item.path ? (
                       <Link
                         to={item.path}
-                        className="relative text-slate-300 hover:text-white transition-all duration-300 group-hover/item:translate-x-2 inline-block"
+                        className="relative text-emerald-100/80 hover:text-emerald-300 transition-all duration-300 group-hover/item:translate-x-2 inline-block"
                       >
                         {item.text}
-                        <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-indigo-500 to-pink-500 group-hover/item:w-full transition-all duration-300"></span>
+                        <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-400 to-cyan-400 group-hover/item:w-full transition-all duration-300"></span>
                       </Link>
                     ) : (
-                      <span className="text-slate-300 group-hover/item:text-white transition-colors duration-300">
+                      <span className="text-emerald-100/80 group-hover/item:text-emerald-300 transition-colors duration-300 break-all">
                         {item.text}
                       </span>
                     )}
@@ -98,18 +96,17 @@ function Footer() {
         </div>
 
         {/* Footer Bottom */}
-        <div className="relative pt-8 border-t border-indigo-500/20">
+        <div className="relative pt-8 border-t border-emerald-500/20">
           <div className="text-center">
-            <p className="text-slate-400 font-semibold transition-all duration-300 hover:text-white hover:scale-105 inline-block">
-              © {currentYear} Akarsh Shukla. All rights reserved.
-              <span className="inline-block ml-2 animate-pulse">✨</span>
+            <p className="text-emerald-400/70 text-sm font-semibold transition-all duration-300 hover:text-emerald-300 inline-block">
+              © {currentYear} Akarsh Shukla // [STATUS: ALL_SYSTEMS_OPERATIONAL]
             </p>
           </div>
         </div>
       </div>
 
       {/* Shimmer Effect */}
-      <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full animate-shimmer pointer-events-none"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-transparent via-emerald-400/5 to-transparent -translate-x-full animate-shimmer pointer-events-none"></div>
     </footer>
   );
 }

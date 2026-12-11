@@ -24,21 +24,21 @@ function FloatingShape({ position, color, speed }) {
 
 export default function Background3D() {
   return (
-    <div className="fixed inset-0 -z-50 bg-slate-950">
+    <div className="fixed inset-0 -z-50 bg-[#020604]">
       <Canvas>
         <PerspectiveCamera makeDefault position={[0, 0, 10]} />
-        
-        {/* Lighting */}
+
+        {/* Cyber Lighting */}
         <ambientLight intensity={0.5} />
-        <pointLight position={[10, 10, 10]} intensity={1} />
-        
-        {/* The Stars */}
+        <pointLight position={[10, 10, 10]} intensity={1} color="#00ff41" />
+
+        {/* Matrix Starfield */}
         <Stars radius={100} depth={50} count={5000} factor={4} saturation={0} fade speed={1} />
 
-        {/* Floating Abstract Shapes */}
-        <FloatingShape position={[-3, 2, -5]} color="#6366f1" speed={2} /> {/* Indigo */}
-        <FloatingShape position={[4, -2, -4]} color="#ec4899" speed={1.5} /> {/* Pink */}
-        <FloatingShape position={[-4, -3, -6]} color="#a855f7" speed={1} /> {/* Purple */}
+        {/* Floating Cyber Wireframes */}
+        <FloatingShape position={[-3, 2, -5]} color="#00ff41" speed={2} />
+        <FloatingShape position={[4, -2, -4]} color="#06b6d4" speed={1.5} />
+        <FloatingShape position={[-4, -3, -6]} color="#10b981" speed={1} />
       </Canvas>
     </div>
   );
